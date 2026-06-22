@@ -1,0 +1,25 @@
+ÖRNEK/DEMO İÇERİKTİR - GERÇEK HUKUKİ METİN DEĞİLDİR.
+
+KİRA SÖZLEŞMESİ ÖZET METNİ
+
+Taraflar:
+Kiraya veren: Demo Gayrimenkul A.Ş.
+Kiracı: Örnek Teknoloji Ltd. Şti.
+Kiralama konusu: İstanbul'da bulunan ofis alanı.
+Sözleşme başlangıç tarihi: 01.03.2026
+Sözleşme bitiş tarihi: 28.02.2027
+
+Ödeme yükümlülüğü:
+Kiracı aylık kira bedelini her ayın en geç beşinci günü kiraya verenin yazılı olarak bildirdiği banka hesabına öder. Kira bedelinin zamanında ödenmemesi halinde kiracı, geciken her gün için aylık kira bedelinin binde ikisi oranında gecikme cezası ödemeyi kabul eder.
+
+Bildirim süresi:
+Taraflardan biri sözleşmeyi yenilemek istemiyorsa, sözleşme bitiş tarihinden en az otuz gün önce diğer tarafa yazılı bildirim yapmalıdır. Bildirim noter, iadeli taahhütlü posta veya güvenli elektronik posta yoluyla yapılabilir.
+
+Fesih şartları:
+Kiracı kira bedelini üst üste iki ay ödemezse kiraya veren yazılı ihtar gönderir. İhtarın tebliğinden itibaren on gün içinde ödeme yapılmazsa kiraya veren sözleşmeyi haklı nedenle feshedebilir. Kiracı da taşınmazın kullanımını önemli ölçüde engelleyen ayıpların on beş gün içinde giderilmemesi halinde sözleşmeyi feshedebilir.
+
+Uyuşmazlık çözümü:
+Taraflar öncelikle iyi niyetli müzakere yapmayı kabul eder. Müzakere ile çözüm sağlanamazsa İstanbul Anadolu Mahkemeleri ve İcra Daireleri yetkilidir.
+
+Önemli tarihler:
+01.03.2026 teslim tarihi, 05.03.2026 ilk ödeme tarihi, 28.02.2027 sözleşme bitiş tarihidir.

@@ -1,0 +1,30 @@
+{
+  "name": "lexassist-lite",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "seed": "node scripts/seed-sample-documents.mjs",
+    "reset-demo": "node scripts/reset-demo.mjs"
+  },
+  "dependencies": {
+    "mammoth": "^1.12.0",
+    "next": "16.2.9",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.17",
+    "@types/react-dom": "^18.3.5",
+    "eslint": "^9.39.1",
+    "eslint-config-next": "16.2.9",
+    "typescript": "^5.7.2"
+  },
+  "overrides": {
+    "postcss": "8.5.15"
+  }
+}

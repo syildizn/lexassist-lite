@@ -1,0 +1,27 @@
+ÖRNEK/DEMO İÇERİKTİR - GERÇEK HUKUKİ METİN DEĞİLDİR.
+
+DAVA ÖZETİ
+
+Dosya konusu:
+Davacı şirket, davalı tedarikçinin hizmet sözleşmesinde belirtilen teslim tarihine uymadığını ve eksik teslim nedeniyle ticari kayba uğradığını ileri sürmektedir. Davalı ise gecikmenin davacının geç onay verdiği kapsam değişikliklerinden kaynaklandığını savunmaktadır.
+
+Önemli tarihler:
+Sözleşme imza tarihi 10.01.2026, ilk teslim tarihi 10.03.2026, revize teslim tarihi 25.03.2026, ihtarname tarihi 02.04.2026 ve dava açılış tarihi 18.04.2026 olarak belirtilmiştir.
+
+Ödeme yükümlülüğü:
+Sözleşmede davacının ara ödeme yapması, davalının da ara ödeme sonrası teknik raporu teslim etmesi düzenlenmiştir. Davacı ara ödemenin yapıldığını, davalı ise ödemenin iki gün gecikmeli geldiğini beyan etmektedir.
+
+Gecikme cezası:
+Sözleşmeye göre teslimde gecikilen her takvim günü için toplam hizmet bedelinin binde üçü oranında gecikme cezası uygulanır. Ancak gecikmenin mücbir sebep veya yazılı onaylı kapsam değişikliğinden kaynaklanması halinde ceza uygulanmayacağı belirtilmiştir.
+
+Fesih şartları:
+Taraflardan biri esaslı borcunu yerine getirmezse diğer taraf yedi gün süreli yazılı ihtar gönderebilir. İhtar süresi içinde aykırılık giderilmezse sözleşme haklı nedenle feshedilebilir.
+
+Bildirim süresi:
+Sözleşmede proje takvimini etkileyebilecek risklerin en az üç iş günü içinde yazılı olarak bildirilmesi gerektiği düzenlenmiştir. Davacı, davalının gecikme riskini zamanında bildirmediğini iddia etmektedir.
+
+Uyuşmazlık çözümü:
+Taraflar dava öncesinde arabuluculuğa başvurmuş ancak anlaşma sağlanamamıştır. Yetkili mahkeme olarak İstanbul Mahkemeleri belirtilmiştir.
+
+Ön değerlendirme:
+Riskli hükümler; gecikme cezasının kapsam değişikliği istisnası, bildirim sürelerine uyulup uyulmadığı ve ara ödemenin gecikmesinin teslim takvimine etkisidir.
